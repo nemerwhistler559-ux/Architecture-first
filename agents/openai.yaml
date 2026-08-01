@@ -1,0 +1,6 @@
+interface:
+  display_name: "Architecture First"
+  short_description: "先做可维护的软件与Agent架构"
+  default_prompt: "Use $software-architecture-first to design a maintainable app or agent architecture before coding."
+policy:
+  allow_implicit_invocation: true
